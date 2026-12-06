@@ -15,6 +15,8 @@ Simulador de examen para el título **PER (Patrón de Embarcaciones de Recreo)**
 - Respuestas tomadas de las plantillas de respuestas oficiales (IAD) y de los PDF de CAIB y Euskadi. Las explicaciones están redactadas aparte como ayuda de estudio.
 - Se han eliminado duplicados y las preguntas que requieren carta o figura.
 
+**Manual en ruso**: [uchebnik_PER.pdf](uchebnik_PER.pdf), con los términos españoles entre paréntesis.
+
 **Aviso**: material de estudio **no oficial**. Pueden quedar errores. Prevalecen siempre las fuentes oficiales (RD 875/2014, convocatorias de cada comunidad autónoma).
 
 **Publicar en GitHub Pages**: sube el contenido de esta carpeta a un repositorio y activa Pages (rama principal, carpeta raíz). Todas las rutas son relativas, así que funciona en `https://usuario.github.io/repositorio/`. El archivo `.nojekyll` evita el procesado de Jekyll. Al actualizar `index.html`, el service worker cambia de versión de caché automáticamente (se regenera con `simulador/build_web.py`).
@@ -33,6 +35,8 @@ Simulador de examen para el título **PER (Patrón de Embarcaciones de Recreo)**
 - Вопросы из официальных экзаменов: Instituto Andaluz del Deporte (Андалусия), Govern de les Illes Balears (CAIB) и Gobierno Vasco (Euskadi).
 - Ответы из официальных таблиц ответов (IAD) и из PDF CAIB и Euskadi. Объяснения написаны отдельно как учебная подсказка.
 - Убраны дубликаты и вопросы, которым нужна карта или рисунок.
+
+**Учебник на русском**: [uchebnik_PER.pdf](uchebnik_PER.pdf), испанские термины в скобках.
 
 **Важно**: это **неофициальное** учебное пособие, ошибки возможны. Всегда приоритет у официальных источников (RD 875/2014, объявления каждой автономии).
 

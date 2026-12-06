@@ -1,5 +1,5 @@
 // Service worker de Simulador PER. Rutas relativas: funciona en https://usuario.github.io/repo/
-const CACHE = 'per-5485f5ac38';
+const CACHE = 'per-a0d91c5b7e';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png',
   './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
